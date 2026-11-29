@@ -1,1 +1,15 @@
+name: CoderCo Custom Action
 
+descripton: Greet someonne and record the time
+
+inputs:
+  who-to-greet:
+    description: who to greet
+    required: true
+    default: Hello
+
+runs:
+ using: node20
+ main: dist/index.js
+     
+  
